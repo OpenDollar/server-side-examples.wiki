@@ -8,9 +8,9 @@ OD is created in the amount of 25 bln units and kept by the team. Anyone can rev
 ### Distribution model
 
 The distribution model is going to be next,
-Referrals and marketing activity by users - 50 %
-Social & non-profit fundraising initiatives - 40 %
-Support of the market price and liquidity by the team - 10%. 
+- Referrals and marketing activity by users - 50 %
+- Social & non-profit fundraising initiatives - 40 %
+- Support of the market price and liquidity by the team - 10%. 
 
 ### What is our goal
 
