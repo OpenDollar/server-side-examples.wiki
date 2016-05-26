@@ -14,7 +14,7 @@ The distribution model is going to be next,
 
 ### What is our goal
 
-We have the ambitious plan to archive 1 billion users in our ecosystem providing unique products and services. More people join our network - more value the network have. More value we have therefore it makes higher the price of OD at the market. The team believes in the project and exchanges OD to BTC/Fiat at fixed rate. The rate is higher - more close we are to the goal (a number of users in the ecosystem). Think about it as a partnership, we develop the community together with users and share the value of the network with them by paying for it.       
+We have the ambitious plan to archive 1 billion users in our ecosystem providing unique products and services. More people join our network - more value the network have. More value we have therefore it makes higher the price of OD at the market. The team believes in the project and exchanges OD to BTC/Fiat at fixed rate. The rate is going higher - more close we are to the goal (a number of users in the ecosystem). Think about it as a partnership, we develop the community together with users and share the value of the network with them by paying for it.       
 
 ### Who is the team
 
